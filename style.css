@@ -1,0 +1,30 @@
+.boxes{width: 800px;
+    height: 400px;
+    border: 10px solid black;
+    display: grid;
+    grid-template-areas: 
+    "a1 a1 a1"
+    "a2 a3 a3"
+    "a2 a4 a5"
+    ;
+}
+.box1{
+    background-color: chocolate;
+    grid-area: a1;
+}
+.box2{
+    background-color: aquamarine;
+    grid-area: a2;
+}
+.box3{
+    background-color: brown;
+    grid-area: a3;
+}
+.box4{
+    background-color: darkgreen;
+    grid-area: a4;
+}   
+.box5{
+    background-color: darkgoldenrod;
+    grid-area: a5;
+}
